@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root
+{
+    --primary: #904AC5;
+
+    @media (prefers-color-scheme: dark)
+    {
+        --black: var(--colorBlack);
+        --white: var(--colorWhite);
+
+        .icon
+        {
+            filter: invert(0);
+        }
+    }
+
+    @media (prefers-color-scheme: light)
+    {
+        --black: var(--colorWhite);
+        --white: var(--colorBlack);
+        .icon
+        {
+            filter: invert(1);
+        }
+    }
+
+    --colorBlack: #19161f;
+    --colorWhite: #F8F6FA;
+
+    --boldless: 500;
+    
+    --default-gap: 8px;
+
+    --font-primary: "Inter", sans-serif;
+}
+
+html
+{
+    scroll-behavior: smooth;
+    font-family: var(--font-primary);
+}
+
+:target
+{
+    scroll-margin-top: 100px;
+}
+
+body
+{
+    display: grid;
+    grid-template-columns: 1fr 250px 100px;
+    grid-template-rows: auto 1fr auto;
+
+    grid-template-areas: 
+        "header header header"
+        "main search aside"
+        "footer search aside";
+
+    background-color: var(--black);
+    color: var(--white);
+}
+
+header
+{
+    grid-area: header;
+}
+
+aside
+{
+    grid-area: aside;
+    max-height: 100dvh;
+    top: 0;
+    position: sticky;
+    z-index: 1;
+}
+
+.search
+{
+    grid-area: search;
+}
+
+main
+{
+    grid-area: main;
+}
+
+footer
+{
+    grid-area: footer;
+}
+
+select, input[type="submit"]
+{
+    cursor: pointer;
+}

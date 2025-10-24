@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIZ Animation Hub — Ideias</title>
+
+    <link rel="stylesheet" href="./Assets/css/_reset.css">
+    <link rel="stylesheet" href="./Assets/css/default.css">
+    <link rel="stylesheet" href="./Assets/css/style.css">
+
+    <link rel="shortcut icon" href="./Assets/images/favicon/icon_dark.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+    <link rel="shortcut icon" href="./Assets/images/favicon/icon_light.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+
+    <script src="./Assets/Scripts/main.js" defer></script>
+</head>
+<body>
+    <section class="popups">
+        <div class="container_editar popup_module" id="editarItem">
+            <p class="descOrange">Você está modificando uma Ideia.</p>
+            <div class="wrapper_editar">
+                <label for="idIdea">ID</label>
+                <input type="number" min="1" id="idIdea" placeholder="ID da Ideia">
+            </div>
+            <div class="wrapper_editar">
+                <label for="nomeIdea">Título</label>
+                <input type="text" id="nomeIdea" placeholder="Ex: Animação de vento nas folhas">
+            </div>
+            <div class="wrapper_editar">
+                <label for="catIdea">Categoria</label>
+                <select name="" id="catIdea">
+                    <option value="">Personagens</option>
+                    <option value="">Efeitos (FX)</option>
+                    <option value="">Cenários</option>
+                    <option value="">UI</option>
+                </select>
+            </div>
+            <div class="wrapper_editar">
+                <label for="etapaIdea">Etapa Atual</label>
+                <select name="" id="etapaIdea">
+                    <option value="">Conceito</option>
+                    <option value="">Storyboard</option>
+                    <option value="">Animatic</option>
+                    <option value="">Produção</option>
+                </select>
+            </div>
+            <div class="wrapper_last">
+                <div class="wrapper_editar">
+                    <label for="statusIdea">Status</label>
+                    <select name="" id="statusIdea">
+                        <option value="">Planejando</option>
+                        <option value="">Em Análise</option>
+                        <option value="">Aprovado</option>
+                    </select>
+                </div>
+                <div class="wrapper_editar">
+                    <label for="complexIdea">Complexidade</label>
+                    <select name="" id="complexIdea">
+                        <option value="">Simples</option>
+                        <option value="">Média</option>
+                        <option value="">Alta</option>
+                    </select>
+                </div>
+            </div>
+            <div class="wrapper_button">
+                <button class="darkRedButton"><a href="#">Cancelar</a></button>
+                <button class="orangeButton"><a href="#">Editar</a></button>
+            </div>
+        </div>
+        <div class="container_editar popup_module" id="deletarItem">
+            <p class="descRed">Você tem certeza que quer deletar esta Ideia?</p>
+            <div class="wrapper_editar">
+                <label for="idIdea1">ID</label>
+                <input type="number" min="1" id="idIdea1" placeholder="ID" disabled>
+            </div>
+            <div class="wrapper_editar">
+                <label for="nomeIdea1">Título</label>
+                <input type="text" id="nomeIdea1" placeholder="Ex: Animação de vento nas folhas" disabled>
+            </div>
+            <div class="wrapper_button">
+                <button class="darkRedButton"><a href="#">Cancelar</a></button>
+                <button class="redButton"><a href="#">Deletar</a></button>
+            </div>
+        </div>
+        <div class="container_editar popup_module" id="addItem">
+            <p class="descGreen">Você está adicionando uma nova Ideia!</p>
+            <div class="wrapper_editar">
+                <label for="nomeIdea2">Título</label>
+                <input type="text" id="nomeIdea2" placeholder="Ex: Animação de vento nas folhas">
+            </div>
+            <div class="wrapper_editar">
+                <label for="catIdea2">Categoria</label>
+                <select name="" id="catIdea2">
+                    <option value="">Personagens</option>
+                    <option value="">Efeitos (FX)</option>
+                    <option value="">Cenários</option>
+                    <option value="">UI</option>
+                </select>
+            </div>
+            <div class="wrapper_button">
+                <button class="darkRedButton"><a href="#">Cancelar</a></button>
+                <button><a href="#">Adicionar</a></button>
+            </div>
+        </div>
+        <div class="container_editar popup_module" id="editarUser">
+            <p class="descOrange">Você está editando seu perfil!</p>
+            <div class="wrapper_editar">
+                <label for="nomeUser">Usuário</label>
+                <input type="text" id="nomeUser" placeholder="Nome de Usuário..." value="Luqi">
+            </div>
+            <div class="wrapper_editar">
+                <label for="passUser">Senha</label>
+                <input type="password" id="passUser" placeholder="Insira sua senha" value="TaciLu2002@">
+            </div>
+            <div class="wrapper_editar">
+                <label for="passUser1">Confirmar Senha</label>
+                <input type="password" id="passUser1" placeholder="Insira sua senha novamente...">
+            </div>
+            <div class="wrapper_editar">
+                <label for="imgUser">Modificar foto de usuário</label>
+                <input type="file" id="imgUser" accept="image/*">
+            </div>
+            <div class="wrapper_button">
+                <button class="darkRedButton"><a href="#">Cancelar</a></button>
+                <button class="orangeButton"><a href="#">Atualizar</a></button>
+            </div>
+        </div>
+        <div class="container_editar popup_module" id="editarImageItem">
+            <p class="descOrange">Você está editando a imagem do Item!</p>
+            <div class="wrapper_editar">
+                <label for="nomeUser1">Cadastrar Imagem</label>
+                <input type="text" id="nomeUser1" placeholder="Título exibido da imagem...">
+                <input type="file" id="imgUser1" accept="image/*">
+            </div>
+            <div class="wrapper_button">
+                <button class="darkRedButton"><a href="#">Cancelar</a></button>
+                <button class="greenButton"><a href="#">Cadastrar Imagem</a></button>
+            </div>
+        </div>
+    </section>
+    <div id="header-placeholder"></div>
+    <div id="aside-placeholder"></div>
+    <form class="search">
+        <div class="wrapper_search searchbox">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M16.6725 16.6412L21 21M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+            <input type="search" id="pesquisarInput">
+            <input type="submit" value="Pesquisar">
+        </div>
+        <div class="filters">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M20.058 9.72255C21.0065 9.18858 21.4808 8.9216 21.7404 8.49142C22 8.06124 22 7.54232 22 6.50448V5.81466C22 4.48782 22 3.8244 21.5607 3.4122C21.1213 3 20.4142 3 19 3H5C3.58579 3 2.87868 3 2.43934 3.4122C2 3.8244 2 4.48782 2 5.81466V6.50448C2 7.54232 2 8.06124 2.2596 8.49142C2.5192 8.9216 2.99347 9.18858 3.94202 9.72255L6.85504 11.3624C7.49146 11.7206 7.80967 11.8998 8.03751 12.0976C8.51199 12.5095 8.80408 12.9935 8.93644 13.5872C9 13.8722 9 14.2058 9 14.8729L9 17.5424C9 18.452 9 18.9067 9.25192 19.2613C9.50385 19.6158 9.95128 19.7907 10.8462 20.1406C12.7248 20.875 13.6641 21.2422 14.3321 20.8244C15 20.4066 15 19.4519 15 17.5424V14.8729C15 14.2058 15 13.8722 15.0636 13.5872C15.1959 12.9935 15.488 12.5095 15.9625 12.0976" stroke="var(--white)" stroke-width="1.5" stroke-linecap="round"></path> </g></svg>
+            <label>Filtros</label>
+        </div>
+        <div class="wrapper_search">
+            <label for="">ID</label>
+            <input type="number" minlength="1" min="1" placeholder="ID da Ideia...">
+        </div>
+        <div class="wrapper_search">
+            <label for="">Categoria</label>
+            <select name="" id="">
+                <option value="0" selected>Personagens</option>
+                <option value="1">Efeitos (FX)</option>
+                <option value="2">Cenários</option>
+                <option value="3">UI</option>
+            </select>
+        </div>
+        <div class="wrapper_search">
+            <label for="">Etapa Atual</label>
+            <select name="" id="">
+                <option value="0" selected>Conceito</option>
+                <option value="1">Storyboard</option>
+                <option value="2">Animatic</option>
+                <option value="3">Produção</option>
+            </select>
+        </div>
+        <div class="wrapper_search">
+            <label for="">Complexidade</label>
+            <select name="" id="">
+                <option value="0" selected>Simples</option>
+                <option value="1">Média</option>
+                <option value="2">Alta</option>
+            </select>
+        </div>
+        <div class="wrapper_search">
+            <label for="">Status</label>
+            <select name="" id="">
+                <option value="0" selected>Planejando</option>
+                <option value="1">Em Análise</option>
+                <option value="2">Aprovado</option>
+            </select>
+        </div>
+        <input type="submit" value="Filtrar">
+    </form>
+    <main>
+        <h1 class="main_title">Ideias de Animação</h1>
+        <div class="container_tabela">
+            <section class="animacoes">
+                <div class="wrapper_filter">
+                    <p>ID</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Título</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Categoria</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Etapa Atual</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Status</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Complexidade</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>1</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Vento nas Folhas</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Cenários</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Conceito</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Planejando</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Simples</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>2</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Transformação Mágica</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Efeitos (FX)</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Storyboard</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Em Análise</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Alta</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>3</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Salto do Herói</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Personagens</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Animatic</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Aprovado</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Média</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>4</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Botão Pulsante</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>UI</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Conceito</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Planejando</p>
+                </div>
+                <div class="wrapper_filter">
+                    <p>Simples</p>
+                </div>
+            </section>
+            <section class="modAnimacoes">
+                <div class="wrapper_mod">
+                    <p>Modificar</p>
+                </div>
+                <div class="wrapper_mod">
+                    <p>Excluir</p>
+                </div>
+                <div class="wrapper_mod">
+                    <p>Imagem</p>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarItem"><img src="./Assets/images/icons/modify.svg" alt="" class="modify icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#deletarItem"><img src="./Assets/images/icons/delete.svg" alt="" class="delete icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarImageItem"><img src="./Assets/images/icons/image.svg" alt="" class="image icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarItem"><img src="./Assets/images/icons/modify.svg" alt="" class="modify icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#deletarItem"><img src="./Assets/images/icons/delete.svg" alt="" class="delete icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarImageItem"><img src="./Assets/images/icons/image.svg" alt="" class="image icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarItem"><img src="./Assets/images/icons/modify.svg" alt="" class="modify icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#deletarItem"><img src="./Assets/images/icons/delete.svg" alt="" class="delete icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarImageItem"><img src="./Assets/images/icons/image.svg" alt="" class="image icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarItem"><img src="./Assets/images/icons/modify.svg" alt="" class="modify icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#deletarItem"><img src="./Assets/images/icons/delete.svg" alt="" class="delete icon"></a>
+                </div>
+                <div class="wrapper_mod">
+                    <a href="#editarImageItem"><img src="./Assets/images/icons/image.svg" alt="" class="image icon"></a>
+                </div>
+            </section>
+        </div>
+    </main>
+    <div id="footer-placeholder"></div>
+</body>
+</html>
